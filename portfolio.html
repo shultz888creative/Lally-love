@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио - ПЕРМАНЕНТ ОТ ОЛЬГИ ШУЛЬЦ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+
+    <div id="canvas-container"></div>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">ОЛЬГА <span class="logo-eye"><i class="fas fa-eye"></i></span> ШУЛЬЦ</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="portfolio.html" class="active">Портфолио</a></li>
+                    <li><a href="index.html#reviews">Отзывы</a></li>
+                    <li><a href="booking.html">Календарь</a></li>
+                    <li><a href="booking.html" class="btn-primary">Записаться</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container fade-in">
+            <h1>Мои Работы</h1>
+        </div>
+    </div>
+
+    <section class="section portfolio">
+        <div class="container">
+            <!-- Category Filters -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="brows">Брови</button>
+                <button class="filter-btn" data-filter="lips">Губы</button>
+                <button class="filter-btn" data-filter="eyes">Глаза</button>
+                <button class="filter-btn" data-filter="other">Другое</button>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card fade-up" data-category="brows">
+                    <i class="fas fa-pencil-alt fa-3x service-icon"></i>
+                    <h3>Брови - Пример 1</h3>
+                    <p>Естественная форма с идеальным цветом</p>
+                </div>
+
+                <div class="service-card fade-up" data-category="lips" style="transition-delay: 0.1s;">
+                    <i class="fas fa-kiss fa-3x service-icon"></i>
+                    <h3>Губы - Пример 1</h3>
+                    <p>Корейская техника с мягким градиентом</p>
+                </div>
+
+                <div class="service-card fade-up" data-category="eyes" style="transition-delay: 0.2s;">
+                    <i class="fas fa-eye fa-3x service-icon"></i>
+                    <h3>Глаза - Пример 1</h3>
+                    <p>Межресничное пространство</p>
+                </div>
+
+                <div class="service-card fade-up" data-category="brows" style="transition-delay: 0.3s;">
+                    <i class="fas fa-magic fa-3x service-icon"></i>
+                    <h3>Брови - Пример 2</h3>
+                    <p>Акварельная техника для естественности</p>
+                </div>
+
+                <div class="service-card fade-up" data-category="lips" style="transition-delay: 0.4s;">
+                    <i class="fas fa-kiss-wink-heart fa-3x service-icon"></i>
+                    <h3>Губы - Пример 2</h3>
+                    <p>Объем и четкий контур</p>
+                </div>
+
+                <div class="service-card fade-up" data-category="eyes" style="transition-delay: 0.5s;">
+                    <i class="fas fa-eye-slash fa-3x service-icon"></i>
+                    <h3>Глаза - Пример 2</h3>
+                    <p>Стрелки для выразительного взгляда</p>
+                </div>
+
+                <div class="service-card fade-up" data-category="other" style="transition-delay: 0.6s;">
+                    <i class="fas fa-paint-brush fa-3x service-icon"></i>
+                    <h3>Другое - Пример 1</h3>
+                    <p>Комплексный перманентный макияж</p>
+                </div>
+
+                <div class="service-card fade-up" data-category="brows" style="transition-delay: 0.7s;">
+                    <i class="fas fa-spa fa-3x service-icon"></i>
+                    <h3>Брови - Пример 3</h3>
+                    <p>Волосковая техника для реалистичности</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 ПЕРМАНЕНТ ОТ ОЛЬГИ ШУЛЬЦ. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="background-3d.js"></script>
+</body>
+
+</html>

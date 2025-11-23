@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - ПЕРМАНЕНТ ОТ ОЛЬГИ ШУЛЬЦ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+
+    <div id="canvas-container"></div>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">ОЛЬГА <span class="logo-eye"><i class="fas fa-eye"></i></span> ШУЛЬЦ</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="portfolio.html">Портфолио</a></li>
+                    <li><a href="index.html#reviews">Отзывы</a></li>
+                    <li><a href="booking.html">Календарь</a></li>
+                    <li><a href="booking.html" class="btn-primary">Записаться</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Marquee Section -->
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <!-- Placeholder Images (Replace with real images) -->
+            <div class="marquee-item"><img src="https://placehold.co/300x200/ff1493/ffffff?text=Brows" alt="Brows">
+            </div>
+            <div class="marquee-item"><img src="https://placehold.co/300x200/1a1a1a/ff1493?text=Lips" alt="Lips"></div>
+            <div class="marquee-item"><img src="https://placehold.co/300x200/ff1493/ffffff?text=Eyes" alt="Eyes"></div>
+            <div class="marquee-item"><img src="https://placehold.co/300x200/1a1a1a/ff1493?text=Process" alt="Process">
+            </div>
+            <div class="marquee-item"><img src="https://placehold.co/300x200/ff1493/ffffff?text=Result" alt="Result">
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="marquee-item"><img src="https://placehold.co/300x200/ff1493/ffffff?text=Brows" alt="Brows">
+            </div>
+            <div class="marquee-item"><img src="https://placehold.co/300x200/1a1a1a/ff1493?text=Lips" alt="Lips"></div>
+            <div class="marquee-item"><img src="https://placehold.co/300x200/ff1493/ffffff?text=Eyes" alt="Eyes"></div>
+            <div class="marquee-item"><img src="https://placehold.co/300x200/1a1a1a/ff1493?text=Process" alt="Process">
+            </div>
+            <div class="marquee-item"><img src="https://placehold.co/300x200/ff1493/ffffff?text=Result" alt="Result">
+            </div>
+        </div>
+    </div>
+
+    <section class="section contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info slide-left">
+                    <h2>Контактная информация</h2>
+                    <p><i class="fas fa-phone"></i> +375 29 527-38-49</p>
+                    <p><i class="fab fa-telegram"></i> @LallyLoveYou</p>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Минск, проспект Независимости (метро Восток)</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/lally.lovee/" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://t.me/LallyLoveYou" target="_blank"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form slide-right">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="Ваш телефон" required>
+                    <input type="email" placeholder="Ваш email" required>
+                    <input type="text" placeholder="Telegram (например, @username)">
+                    <textarea placeholder="Сообщение" rows="4"></textarea>
+                    <button type="submit" class="btn-primary">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 ПЕРМАНЕНТ ОТ ОЛЬГИ ШУЛЬЦ. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="background-3d.js"></script>
+</body>
+
+</html>

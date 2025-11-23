@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись на процедуру | ПЕРМАНЕНТ ОТ ОЛЬГИ ШУЛЬЦ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="canvas-container"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">ОЛЬГА <span class="logo-eye"><i class="fas fa-eye"></i></span> ШУЛЬЦ</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="portfolio.html">Портфолио</a></li>
+                    <li><a href="index.html#reviews">Отзывы</a></li>
+                    <li><a href="booking.html" class="active">Календарь</a></li>
+                    <li><a href="booking.html" class="btn-primary">Записаться</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container fade-in">
+            <h1>Запись на процедуру</h1>
+        </div>
+    </div>
+
+    <section class="section booking">
+        <div class="container">
+            <div class="booking-layout">
+                <!-- Left Column: Calendar & Time -->
+                <div class="booking-left fade-up">
+                    <div class="calendar-wrapper">
+                        <h2 class="booking-section-title">Выберите дату</h2>
+                        <div class="calendar-header">
+                            <button id="prevMonth"><i class="fas fa-chevron-left"></i></button>
+                            <h2 id="currentMonth">Ноябрь 2023</h2>
+                            <button id="nextMonth"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <div class="calendar-grid" id="calendarGrid">
+                            <!-- Days will be generated here -->
+                        </div>
+                        <div class="calendar-legend">
+                            <div class="legend-item"><span class="dot available"></span> Свободно</div>
+                            <div class="legend-item"><span class="dot booked"></span> Занято</div>
+                            <div class="legend-item"><span class="dot selected"></span> Выбрано</div>
+                        </div>
+                    </div>
+
+                    <!-- Time Slots (Hidden until date selected) -->
+                    <div class="time-slots-wrapper" id="timeSlotsWrapper" style="display: none;">
+                        <h3 class="time-slots-title">Доступное время на <span id="selectedDateDisplay"></span></h3>
+                        <div class="time-slots" id="timeSlots">
+                            <!-- Time slots will be generated here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Client Form -->
+                <div class="booking-right fade-up" style="transition-delay: 0.2s;">
+                    <div class="booking-form-wrapper">
+                        <h2 class="booking-section-title">Ваши данные</h2>
+                        <form class="booking-form" id="bookingForm">
+                            <div class="form-group">
+                                <label for="clientName">Имя</label>
+                                <input type="text" id="clientName" placeholder="Введите ваше имя" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="clientPhone">Телефон</label>
+                                <input type="tel" id="clientPhone" placeholder="+375 (XX) XXX-XX-XX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="clientEmail">Email</label>
+                                <input type="email" id="clientEmail" placeholder="example@mail.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="clientTelegram">Telegram</label>
+                                <input type="text" id="clientTelegram" placeholder="@username">
+                            </div>
+
+                            <button type="submit" class="btn-primary full-width" id="submitBooking">Записаться</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 ПЕРМАНЕНТ ОТ ОЛЬГИ ШУЛЬЦ. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="background-3d.js"></script>
+    <script src="calendar.js"></script>
+</body>
+
+</html>
